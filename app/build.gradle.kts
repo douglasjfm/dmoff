@@ -12,8 +12,8 @@ android {
         applicationId = "douglasltda.dev.offcalls"
         minSdk = 29
         targetSdk = 37
-        versionCode = 9
-        versionName = "1.11.9"
+        versionCode = 10
+        versionName = "1.12.10"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
