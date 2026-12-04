@@ -65,10 +65,13 @@ Sem block lists para manter, sem cadastro, sem anúncios. É só ligar a chave e
 ## 🙋 Usuários voluntários...
 
 Caso se interesse em usar/testar/contribuir, precisa fornecer seu email da PlayStore pois ainda está nas fases de testes fechados:
-
+<!--
 1. Enviar email: **[[LINK DO GOOGLEGROUPS]](https://groups.google.com/g/usuarios-dmoff)**
 2. Aceite o convite de teste na Play Store (precisa estar no google groups antes): **[[LINK DE OPT-IN DO TESTE FECHADO]](https://play.google.com/apps/internaltest/4700406798509207687)**
 3. Instale o app e pronto!
+-->
+1. Link do Teste aberto na playstore: **[Play Store](https://play.google.com/apps/testing/douglasltda.dev.offcalls)**
+2. Instale o app e pronto
 
 Ficou com alguma dúvida? Abra uma [issue com o título "Quero testar"](https://github.com/douglasjfm/dmoff/issues/new?title=Quero%20testar). *(Não publique seu e-mail na issue, porque ela é pública.)*
 
