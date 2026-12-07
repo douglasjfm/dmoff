@@ -21,7 +21,7 @@
 
 O **Deixe-me OFF** nasceu de uma necessidade simples: parar de ser interrompido por ligações de telemarketing, golpes e números desconhecidos. Encontrei 2 apps diferentes na PlayStore e não sei por que cargas d'agua, infelizmente, não funcionaram! Então fiz o dmoff.
 
-A ideia é direta: **quando habilitado, o app bloqueia todas as chamadas de números que não estão na sua agenda de contatos.** Quem você conhece continua chegando normalmente; o resto fica de fora, sem toque e sem interrupção. Na tela inicial há um contador de ligações bloqueadas, e pelo histórico de bloquios pode-se aocmpanhar o funcionamento do app.
+A ideia é direta: **quando habilitado, o app bloqueia todas as chamadas de números que não estão na sua agenda de contatos.** Quem você conhece continua chegando normalmente; o resto fica de fora, sem toque e sem interrupção. Na tela inicial há um contador de ligações bloqueadas, e as chamadas barradas continuam aparecendo no registro de chamadas do próprio telefone.
 
 Sem block lists para manter, sem cadastro, sem anúncios. É só ligar a chave e pronto. Não existe nenhum dado salvo/armazenado fora do smartphone. O app funciona offline.
 
@@ -33,7 +33,6 @@ Sem block lists para manter, sem cadastro, sem anúncios. É só ligar a chave e
 | 📇 **Agenda como lista permitida (allowlist)** | Só tocam as chamadas de quem está nos seus contatos. |
 | 🔢 **Comparação inteligente de números** | Contatos salvos com ou sem DDD, `+55` ou outros prefixos são reconhecidos pelos últimos 8 dígitos. |
 | 📊 **Contador de bloqueios** | Veja quantas chamadas foram barradas desde a ativação. |
-| 🗂️ **Histórico de chamadas bloqueadas** | Consulte o número e o horário de cada chamada barrada. |
 | 🔐 **Painel de permissões** | Confira em um só lugar se tudo o que o app precisa foi concedido. |
 | 🔒 **Tudo no aparelho** | A filtragem usa a API nativa de triagem de chamadas do Android (`CallScreeningService`). Nenhum dado sai do seu celular. |
 
@@ -42,21 +41,19 @@ Sem block lists para manter, sem cadastro, sem anúncios. É só ligar a chave e
 <p align="center">
   <img src="amostras/home.png" alt="Tela inicial" width="250" />
   &nbsp;&nbsp;
-  <img src="amostras/historico.png" alt="Histórico de chamadas bloqueadas" width="250" />
-  &nbsp;&nbsp;
   <img src="amostras/permissoes.png" alt="Status das permissões" width="250" />
 </p>
 <p align="center">
-  <sub><b>Início</b> · <b>Histórico de bloqueios</b> · <b>Permissões</b></sub>
+  <sub><b>Início</b> · <b>Permissões</b></sub>
 </p>
 
 ## ⚙️ Como funciona
 
-1. Instale o app e conceda as permissões de **Contatos**, **Registro de chamadas** e **Filtragem de chamadas**.
+1. Instale o app e conceda as permissões de **Contatos** e **Filtragem de chamadas**.
 2. Na tela inicial, ative o bloqueio. O status muda para <code>HABILITADO</code>.
 3. Toda chamada recebida é comparada com a sua agenda:
    - ✅ **Está nos contatos:** a chamada toca normalmente.
-   - ⛔ **Não está:** a chamada é rejeitada silenciosamente e registrada no histórico.
+   - ⛔ **Não está:** a chamada é rejeitada silenciosamente e fica visível no registro de chamadas do telefone.
 
 > **Requisitos:** Android 10 (API 29) ou superior.
 
