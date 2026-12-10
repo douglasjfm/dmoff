@@ -42,6 +42,8 @@ Sem block lists para manter, sem cadastro, sem anúncios. É só ligar a chave e
   <img src="amostras/home.png" alt="Tela inicial" width="250" />
   &nbsp;&nbsp;
   <img src="amostras/permissoes.png" alt="Status das permissões" width="250" />
+  &nbsp;&nbsp;
+  <img src="amostras/about.png" alt="Status das permissões" width="250" />
 </p>
 <p align="center">
   <sub><b>Início</b> · <b>Permissões</b></sub>
