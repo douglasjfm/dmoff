@@ -70,7 +70,7 @@ Caso se interesse em usar/testar/contribuir, precisa fornecer seu email da PlayS
 1. Link do Teste aberto na playstore: **[Play Store](https://play.google.com/apps/testing/douglasltda.dev.offcalls)**
 2. Instale o app e pronto
 
-Ficou com alguma dúvida? Abra uma [issue com o título "Quero testar"](https://github.com/douglasjfm/dmoff/issues/new?title=Quero%20testar). *(Não publique seu e-mail na issue, porque ela é pública.)*
+Ficou com alguma dúvida? Abra uma [issue com o título "Quero testar"](https://github.com/douglasjfm/dmoff/issues/new?title=Quero%20testar).
 
 > Qualquer coisa só falar na issue.
 
