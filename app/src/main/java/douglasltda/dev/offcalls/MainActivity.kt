@@ -11,6 +11,8 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material3.*
@@ -20,6 +22,14 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringArrayResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.LinkAnnotation
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextLinkStyles
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.withLink
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import douglasltda.dev.offcalls.ui.theme.OffCallsTheme
@@ -100,6 +110,13 @@ class MainActivity : AppCompatActivity() {
                                     currentScreen = "permissions"
                                 }
                             )
+                            DropdownMenuItem(
+                                text = { Text(getString(R.string.str_menu_about)) },
+                                onClick = {
+                                    showMenu = false
+                                    currentScreen = "about"
+                                }
+                            )
                         }
                     }
                 )
@@ -109,6 +126,7 @@ class MainActivity : AppCompatActivity() {
                 when (currentScreen) {
                     "main" -> MainScreen()
                     "permissions" -> PermissionsScreen()
+                    "about" -> AboutScreen()
                 }
             }
         }
@@ -266,6 +284,73 @@ class MainActivity : AppCompatActivity() {
                     style = MaterialTheme.typography.bodySmall,
                     color = if (isGranted) Color(0xFF4CAF50) else Color.Red
                 )
+            }
+        }
+    }
+
+    // --- About Screen ---
+
+    @Composable
+    fun AboutScreen() {
+        val sourceUrl = stringResource(R.string.str_policy_source_url)
+        val linkStyles = TextLinkStyles(
+            style = SpanStyle(
+                color = MaterialTheme.colorScheme.primary,
+                textDecoration = TextDecoration.Underline
+            )
+        )
+        val sourceText = buildAnnotatedString {
+            append(stringResource(R.string.str_policy_source))
+            append(" ")
+            withLink(LinkAnnotation.Url(sourceUrl, linkStyles)) { append(sourceUrl) }
+            append(".")
+        }
+
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(16.dp)
+        ) {
+            // The policy text scrolls; the OK button stays visible
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineMedium)
+                Text(
+                    stringResource(R.string.str_versao, getAppVersionName()),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = Color.Gray
+                )
+
+                Text(stringResource(R.string.str_policy_title), style = MaterialTheme.typography.titleLarge)
+                stringArrayResource(R.array.arr_policy_privacy).forEach { paragraph ->
+                    Text(paragraph, style = MaterialTheme.typography.bodyMedium)
+                }
+
+                Text(stringResource(R.string.str_policy_commitment_title), style = MaterialTheme.typography.titleMedium)
+                Text(stringResource(R.string.str_policy_commitment_intro), style = MaterialTheme.typography.bodyMedium)
+                stringArrayResource(R.array.arr_policy_commitment).forEach { item ->
+                    Text(
+                        item,
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.padding(start = 16.dp)
+                    )
+                }
+
+                Text(sourceText, style = MaterialTheme.typography.bodyMedium)
+                Text(stringResource(R.string.str_policy_effective), style = MaterialTheme.typography.bodySmall)
+                Text(stringResource(R.string.str_policy_revised), style = MaterialTheme.typography.bodySmall)
+            }
+
+            Spacer(modifier = Modifier.height(16.dp))
+            Button(
+                onClick = { currentScreen = "main" },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(stringResource(android.R.string.ok))
             }
         }
     }

@@ -1,23 +1,45 @@
+<!-- Idioma padrão: inglês. O português fica em values-pt/strings.xml -->
 <resources>
-    <string name="app_name">Deixe-me OFF</string>
-    <string name="str_bloqueios_cont">Bloqueios desde a ativação: %d</string>
-    <string name="str_bloqueios_na">Bloqueios desde a ativação: n/a</string>
-    <string name="str_versao">Versão: %s</string>
-    <string name="str_hab">HABILITADO</string>
-    <string name="str_desab">DESABILITADO</string>
-    <string name="str_habilitar">Habilitar</string>
-    <string name="str_desabilitar">Desabilitar</string>
-    <string name="str_swit_desc">%s bloqueio</string>
-    <string name="str_menu_perms">Permissões</string>
-    <string name="str_msg_permissao">Permissão concedida</string>
-    <string name="str_msg_permissao_req">Permissão necessária para acessar contatos e identificar bloqueios.</string>
-    <string name="str_btn_verify_permissions">Verifique as permissões</string>
-    <string name="str_perm_contacts">Contatos</string>
-    <string name="str_perm_role">Filtragem de chamadas</string>
-    <string name="str_status_granted">Concedida</string>
-    <string name="str_status_pending">Pendente</string>
-    <string name="str_perm_title">Status das Permissões</string>
+    <string name="app_name" translatable="false">Deixe-me OFF</string>
+    <string name="str_bloqueios_cont">Calls blocked since activation: %d</string>
+    <string name="str_bloqueios_na">Calls blocked since activation: n/a</string>
+    <string name="str_versao">Version: %s</string>
+    <string name="str_hab">ENABLED</string>
+    <string name="str_desab">DISABLED</string>
+    <string name="str_habilitar">Enable</string>
+    <string name="str_desabilitar">Disable</string>
+    <string name="str_swit_desc">%s blocking</string>
+    <string name="str_menu_perms">Permissions</string>
+    <string name="str_msg_permissao">Permission granted</string>
+    <string name="str_msg_permissao_req">Permission is required to access your contacts and identify calls to block.</string>
+    <string name="str_btn_verify_permissions">Check permissions</string>
+    <string name="str_perm_contacts">Contacts</string>
+    <string name="str_perm_role">Call screening</string>
+    <string name="str_status_granted">Granted</string>
+    <string name="str_status_pending">Pending</string>
+    <string name="str_perm_title">Permission Status</string>
 
-    <string name="str_apppref_key_blocker">blocker_enabled</string>
-    <string name="str_apppref_key_counter">blocker_counter</string>
+    <!-- Tela "Sobre": tradução do texto em values-pt/strings.xml -->
+    <string name="str_menu_about">About</string>
+    <string name="str_policy_title">Privacy Policy and Terms of Use</string>
+    <string-array name="arr_policy_privacy">
+        <item>Your privacy is important to us. It is the policy of Deixe-me OFF to respect your privacy regarding any of your information that we may use in the Deixe-me OFF app. At no time is any of your data collected outside your smartphone.</item>
+        <item>The app uses information from your Contact List only when it really needs it to provide you with the service of blocking calls from numbers that are not in your Contact List. Deixe-me OFF does this only with your knowledge and consent, through the permissions that you must grant in the operating system (Android) of your smartphone.</item>
+        <item>Deixe-me OFF can work entirely offline, with no need for an Internet connection. At no time does Deixe-me OFF send any data from your smartphone to any server or cloud. The Deixe-me OFF app does not collect and/or store any of your data outside your mobile device. All operation and use of your data take place entirely without any communication between Deixe-me OFF and modules external to your mobile device.</item>
+        <item>You are free to refuse our request for Contacts data: simply remove the permissions granted to Deixe-me OFF, or uninstall the app, whenever you want. Your continued use of Deixe-me OFF will be regarded as acceptance of our practices around privacy and personal information. If you have any questions about how we handle user data and personal information, contact us through the project page on GitHub, shown at the end of this text.</item>
+    </string-array>
+    <string name="str_policy_commitment_title">User Commitment</string>
+    <string name="str_policy_commitment_intro">The user undertakes to make appropriate use of the services that Deixe-me OFF offers, including but not limited to the following, being aware that:</string>
+    <string-array name="arr_policy_commitment">
+        <item>• A) The user will not hold the developers liable for any side effects of using the app or for any malfunction of it, such as not receiving calls from numbers that are not in the contact list (which is the function of the app), the app occasionally failing to block a specific number, or the app blocking a number that is in the Contact List.</item>
+        <item>• B) At any time, the user may use the option to Enable or Disable the Call Blocking Function on the main screen of the app, so that calls are blocked, or not, solely according to the express and personal will of the user, who has full control over when Deixe-me OFF is, or is not, blocking phone calls.</item>
+    </string-array>
+    <string name="str_policy_source">Deixe-me OFF is an open source project. The code is available at:</string>
+    <string name="str_policy_source_url" translatable="false">https://github.com/douglasjfm/dmoff</string>
+    <string name="str_policy_effective">This policy is effective as of June 12, 2026, 15:23</string>
+    <string name="str_policy_revised">Revised on December 5, 2026. Revised again on December 10, 2026. This is a translation: in case of any discrepancy, the Portuguese version prevails.</string>
+
+    <!-- Chaves internas do SharedPreferences: NUNCA traduzir nem alterar -->
+    <string name="str_apppref_key_blocker" translatable="false">blocker_enabled</string>
+    <string name="str_apppref_key_counter" translatable="false">blocker_counter</string>
 </resources>

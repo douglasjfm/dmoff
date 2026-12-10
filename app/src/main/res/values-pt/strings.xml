@@ -1,0 +1,38 @@
+<resources>
+    <string name="str_bloqueios_cont">Bloqueios desde a ativação: %d</string>
+    <string name="str_bloqueios_na">Bloqueios desde a ativação: n/a</string>
+    <string name="str_versao">Versão: %s</string>
+    <string name="str_hab">HABILITADO</string>
+    <string name="str_desab">DESABILITADO</string>
+    <string name="str_habilitar">Habilitar</string>
+    <string name="str_desabilitar">Desabilitar</string>
+    <string name="str_swit_desc">%s bloqueio</string>
+    <string name="str_menu_perms">Permissões</string>
+    <string name="str_msg_permissao">Permissão concedida</string>
+    <string name="str_msg_permissao_req">Permissão necessária para acessar contatos e identificar bloqueios.</string>
+    <string name="str_btn_verify_permissions">Verifique as permissões</string>
+    <string name="str_perm_contacts">Contatos</string>
+    <string name="str_perm_role">Filtragem de chamadas</string>
+    <string name="str_status_granted">Concedida</string>
+    <string name="str_status_pending">Pendente</string>
+    <string name="str_perm_title">Status das Permissões</string>
+
+    <!-- Tela "Sobre": texto de amostras/politicas_dxm.odt -->
+    <string name="str_menu_about">Sobre</string>
+    <string name="str_policy_title">Política de Privacidade e Termos de Uso</string>
+    <string-array name="arr_policy_privacy">
+        <item>A sua privacidade é importante para nós. É política do Deixe-me Off respeitar a sua privacidade em relação a qualquer informação sua que possamos utilizar no aplicativo Deixe-me Off. Em momento algum existe coleta de dados seus para fora do seu Smartphone.</item>
+        <item>O aplicativo usa informações dos dados da sua Lista de Contatos apenas quando realmente precisa delas para lhe fornecer serviço de Bloqueio de Ligações de números que não constam na sua Lista de Contatos. O Deixe-me OFF somente faz isso, com o seu conhecimento e consentimento por meio das permissões que precisam ser concedidas por você no Sistema Operacional (Android) do seu Smartphone.</item>
+        <item>O Deixe-me OFF pode funcionar totalmente offline sem necessidade de conexão com Internet. Em momento algum o Deixe-me OFF envia quaisquer dados que sejam do seu Smartphone para algum servidor, nuvem. Não existe qualquer coleta e/ou armazenamento de dados seus fora do seu Aparelho Móvel feitas pelo Aplicativo Deixe-me OFF. Todo o funcionamento e utilização dos seus dados ocorrem inteiramente sem comunicação alguma do Deixe-me OFF com módulos externos ao seu aparelho móvel.</item>
+        <item>Você é livre para recusar a nossa solicitação de informações de dados de Contatos, basta apenas remover as permissões concedidas ao Deixe-me OFF ou mesmo desinstalar o aplicativo quando quiser. O uso continuado de Deixe-me OFF será considerado como aceitação de nossas práticas em torno de privacidade e informações pessoais. Se você tiver alguma dúvida sobre como lidamos com dados do usuário e informações pessoais, entre em contato conosco pela página do projeto no GitHub, indicada ao final deste texto.</item>
+    </string-array>
+    <string name="str_policy_commitment_title">Compromisso do Usuário</string>
+    <string name="str_policy_commitment_intro">O usuário se compromete a fazer uso adequado dos serviços executados que o Deixe-me Off oferece com caráter enunciativo, ciente de:</string>
+    <string-array name="arr_policy_commitment">
+        <item>• A) Não responsabilizar os desenvolvedores por quaisquer efeitos colaterais da utilização do aplicativo ou mau funcionamento do mesmo, como por exemplo, deixar de ter recebido ligações de números que não constam na agenda (que é a função do Aplicativo) ou eventualmente o aplicativo falhar no bloqueio de algum número específico, ou mesmo o Aplicativo bloquear algum número que esteja presente na Lista de Contatos.</item>
+        <item>• B) Ao tempo que quiser basta utilizar a opção de Habilitar ou Desabilitar a Função de Bloqueio de Ligações presente na tela principal do aplicativo, fazendo assim que ligações sejam bloqueadas, ou não, conforme unicamente sua expressa e pessoal vontade e total controle de quando o Deixe-me OFF estará bloqueando, ou não, chamadas telefônicas.</item>
+    </string-array>
+    <string name="str_policy_source">O Deixe-me OFF é um projeto de código aberto. O seguinte é o acesso para o código:</string>
+    <string name="str_policy_effective">Esta política é efetiva a partir de 12 Junho 2026 15:23</string>
+    <string name="str_policy_revised">Revisada em 05 de Dezembro de 2026. Nova revisão em 10 de Dezembro de 2026.</string>
+</resources>
