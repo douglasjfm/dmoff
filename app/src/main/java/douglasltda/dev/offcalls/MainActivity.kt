@@ -3,6 +3,7 @@ package douglasltda.dev.offcalls
 import android.Manifest
 import android.app.role.RoleManager
 import android.content.Context
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Bundle
 import android.widget.Toast
@@ -28,6 +29,7 @@ import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withLink
 import androidx.compose.ui.unit.dp
@@ -117,6 +119,13 @@ class MainActivity : AppCompatActivity() {
                                     currentScreen = "about"
                                 }
                             )
+                            DropdownMenuItem(
+                                text = { Text(getString(R.string.str_menu_share)) },
+                                onClick = {
+                                    showMenu = false
+                                    shareApp()
+                                }
+                            )
                         }
                     }
                 )
@@ -145,6 +154,7 @@ class MainActivity : AppCompatActivity() {
         }
         val iCounter = prefs.getInt(getString(R.string.str_apppref_key_counter), 0)
 
+        Box(modifier = Modifier.fillMaxSize()) {
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -197,6 +207,18 @@ class MainActivity : AppCompatActivity() {
                 prefs.edit().putInt(getString(R.string.str_apppref_key_counter), 0).apply()
             }
         }
+
+        // Explains, at the bottom of the screen, what the current switch state means
+        Text(
+            text = if (isBlockerEnabled) getString(R.string.str_hint_enabled) else getString(R.string.str_hint_disabled),
+            style = MaterialTheme.typography.bodySmall,
+            color = Color.Gray,
+            textAlign = TextAlign.Center,
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .padding(horizontal = 32.dp, vertical = 24.dp)
+        )
+        }
     }
 
     // --- Logic Helpers ---
@@ -213,6 +235,15 @@ class MainActivity : AppCompatActivity() {
             prefs.edit().putBoolean(getString(R.string.str_apppref_key_blocker), true).apply()
             onSuccess()
         }
+    }
+
+    private fun shareApp() {
+        val message = getString(R.string.str_share_message, getString(R.string.str_play_store_url))
+        val sendIntent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_TEXT, message)
+        }
+        startActivity(Intent.createChooser(sendIntent, getString(R.string.str_share_chooser)))
     }
 
     private fun checkAndRequestRole(): Boolean {

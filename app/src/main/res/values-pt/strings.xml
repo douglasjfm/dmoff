@@ -1,4 +1,5 @@
 <resources>
+    <string name="app_name">Deixe-me OFF</string>
     <string name="str_bloqueios_cont">Bloqueios desde a ativação: %d</string>
     <string name="str_bloqueios_na">Bloqueios desde a ativação: n/a</string>
     <string name="str_versao">Versão: %s</string>
@@ -16,9 +17,16 @@
     <string name="str_status_granted">Concedida</string>
     <string name="str_status_pending">Pendente</string>
     <string name="str_perm_title">Status das Permissões</string>
+    <string name="str_hint_enabled">Chamadas de números que não estão na sua lista de contatos serão bloqueadas.</string>
+    <string name="str_hint_disabled">Bloqueio desligado: chamadas de números que não estão na sua lista de contatos não serão bloqueadas.</string>
 
     <!-- Tela "Sobre": texto de amostras/politicas_dxm.odt -->
     <string name="str_menu_about">Sobre</string>
+
+    <!-- Compartilhar -->
+    <string name="str_menu_share">Compartilhar</string>
+    <string name="str_share_chooser">Compartilhar via</string>
+    <string name="str_share_message">Cansado de ligações de telemarketing e de números desconhecidos? 📵 Eu uso o Deixe-me OFF: só toca quem está na minha agenda. É simples, sem anúncios e funciona offline. Experimente: %1$s</string>
     <string name="str_policy_title">Política de Privacidade e Termos de Uso</string>
     <string-array name="arr_policy_privacy">
         <item>A sua privacidade é importante para nós. É política do Deixe-me Off respeitar a sua privacidade em relação a qualquer informação sua que possamos utilizar no aplicativo Deixe-me Off. Em momento algum existe coleta de dados seus para fora do seu Smartphone.</item>
